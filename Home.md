@@ -5,7 +5,7 @@
 **Raul Insuasty**  
 - **Rol:** Líder del proyecto.  
 - **Tareas:** Entendimiento y preparación de los datos, construcción y evaluación de modelos de clasificación.  
-- **Algoritmo trabajado:** Implementación de modelos de clasificación supervisada (Naive Bayes, SVM y Random Forest), con especial foco en la comparación de métricas.  
+- **Algoritmo trabajado:** Implementación de modelos de clasificación supervisada (Naive Bayes, SVM y Regresión Logística), con especial foco en la comparación de métricas.  
 - **Horas dedicadas:** ~20 horas.  
 - **Retos enfrentados:** Manejo del desbalance de clases y ajustes de parámetros en los modelos.  
 - **Soluciones planteadas:** Uso de técnicas de validación cruzada, métricas balanceadas (f1-score) y experimentación con diferentes representaciones de texto.  
