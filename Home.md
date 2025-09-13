@@ -27,7 +27,7 @@
 **Nicolás Prada**  
 - **Rol:** Líder de negocio y documentación.  
 - **Tareas:** Construcción del *canvas* de documentación del proceso, redacción del informe y organización de la wiki en GitHub.  
-- **Trabajo Realizado:** Apoyo en la interpretación de resultados para integrarlos en el *canvas*.  
+- **Trabajo realizado:** Apoyo en la interpretación de resultados para integrarlos en el *canvas*.  
 - **Horas dedicadas:** ~12 horas.  
 - **Retos enfrentados:** Sintetizar la información técnica en un formato claro y alineado con los objetivos del negocio.  
 - **Soluciones planteadas:** Uso del *canvas* de machine learning, diagramas de flujo y redacción en lenguaje accesible.  
