@@ -1,4 +1,4 @@
-## Sección 5. Trabajo en equipo (8%)
+## Sección 5. Trabajo en equipo
 
 ### Roles y tareas de los integrantes
 
