@@ -38,8 +38,8 @@
 ### Distribución de puntos (100 en total)
 
 - Raul Insuasty: **40 puntos**  
-- Martin Del Gordo: **35 puntos**  
-- Nicolás Prada: **25 puntos**
+- Martin Del Gordo: **30 puntos**  
+- Nicolás Prada: **30 puntos**
 
 La distribución se basó en el compromiso en el logro de resultados, la calidad de las contribuciones, el cumplimiento de compromisos adquiridos y la participación equitativa.
 
