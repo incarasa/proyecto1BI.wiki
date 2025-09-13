@@ -5,7 +5,7 @@
 **Raul Insuasty**  
 - **Rol:** Líder del proyecto.  
 - **Tareas:** Entendimiento y preparación de los datos, construcción y evaluación de modelos de clasificación.  
-- **Algoritmo trabajado:** Implementación de modelos de clasificación supervisada (Naive Bayes, SVM y Regresión Logística), con especial foco en la comparación de métricas.  
+- **Trabajo realizado:** Implementación de modelos de clasificación supervisada (Naive Bayes, SVM y Regresión Logística), con especial foco en la comparación de métricas.  
 - **Horas dedicadas:** ~10 horas.  
 - **Retos enfrentados:** Manejo del desbalance de clases y ajustes de parámetros en los modelos.  
 - **Soluciones planteadas:** Uso de técnicas de validación cruzada, métricas balanceadas (f1-score) y experimentación con diferentes representaciones de texto.  
@@ -16,7 +16,7 @@
 **Martin Del Gordo**  
 - **Rol:** Líder de datos y líder de analítica.  
 - **Tareas:** Evaluación comparativa de algoritmos, ajuste de hiperparámetros y consolidación de resultados. Responsable de la elaboración del video de presentación.  
-- **Algoritmo trabajado:** Optimización de hiperparámetros de modelos mediante GridSearchCV y análisis de resultados.  
+- **Trabajo realizado:** Optimización de hiperparámetros de modelos mediante GridSearchCV y análisis de resultados.  
 - **Horas dedicadas:** ~18 horas.  
 - **Retos enfrentados:** Definir criterios de selección del “mejor modelo” y comunicación efectiva de los resultados.  
 - **Soluciones planteadas:** Tablas comparativas, gráficos de métricas y guion estructurado para el video.  
@@ -27,7 +27,7 @@
 **Nicolás Prada**  
 - **Rol:** Líder de negocio y documentación.  
 - **Tareas:** Construcción del *canvas* de documentación del proceso, redacción del informe y organización de la wiki en GitHub.  
-- **Algoritmo trabajado:** Apoyo en la interpretación de resultados para integrarlos en el *canvas*.  
+- **Trabajo Realizado:** Apoyo en la interpretación de resultados para integrarlos en el *canvas*.  
 - **Horas dedicadas:** ~12 horas.  
 - **Retos enfrentados:** Sintetizar la información técnica en un formato claro y alineado con los objetivos del negocio.  
 - **Soluciones planteadas:** Uso del *canvas* de machine learning, diagramas de flujo y redacción en lenguaje accesible.  
