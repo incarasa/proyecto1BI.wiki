@@ -101,6 +101,84 @@
 
 ---
 
+## 4. Resultados
+
+### 4.1. Enfoque de evaluación
+- **Conjunto de prueba:** 485 opiniones (ODS1=112, ODS3=168, ODS4=205).
+- **Métrica principal:** **F1-macro**.
+- **Otras métricas reportadas:** Accuracy, Precision-macro, Recall-macro.
+- **Representación:** TF-IDF; para los modelos comparados se usó la misma vista enriquecida:
+  - **Word n-grams (1–2)** + **Char n-grams (3–5)** unidos y reducción con **χ²** (k=10.000).
+  - Para Naive Bayes se empleó **alpha=1.0** y **fit_prior=False**.
+
+---
+
+### 4.2. Resultados por modelo (test)
+
+#### a) Regresión Logística
+- **Accuracy:** 0.9711  
+- **Precision-macro:** 0.9732 · **Recall-macro:** 0.9607 · **F1-macro:** **0.9659**  
+- **Lectura:** alto rendimiento global, pero **recall bajo en ODS1 (0.8929)**. Confusiones de ODS1 con ODS3 y ODS4 más frecuentes.
+
+**Matriz (filas=verdad, columnas=predicción):**
+- ODS1: [100, 8, 4] · ODS3: [1, 167, 0] · ODS4: [0, 1, 204]
+
+---
+
+#### b) SVM lineal
+- **Accuracy:** 0.9773  
+- **Precision-macro:** 0.9750 · **Recall-macro:** 0.9746 · **F1-macro:** **0.9748**  
+- **Lectura:** el **mejor F1-macro**; matriz casi diagonal. Pequeñas confusiones entre ODS1 y ODS4.
+
+**Matriz:**
+- ODS1: [107, 3, 2] · ODS3: [2, 166, 0] · ODS4: [2, 2, 201]
+
+---
+
+#### c) Naive Bayes (word+char + χ²)
+- **Accuracy:** 0.9773  
+- **Precision-macro:** 0.9746 · **Recall-macro:** 0.9726 · **F1-macro:** **0.9735**  
+- **Lectura:** rendimiento **muy cercano a SVM**; destaca el **recall altísimo en ODS4 (0.9951)**. Entrega **probabilidades** (útil para umbrales/confianza).
+
+**Matriz:**
+- ODS1: [106, 2, 4] · ODS3: [4, 164, 0] · ODS4: [1, 0, 204]
+
+---
+
+### 4.3. Comparación global
+
+| Modelo | Accuracy | Precision-macro | Recall-macro | **F1-macro** |
+|---|---:|---:|---:|---:|
+| **SVM lineal** | 0.9773 | 0.9750 | 0.9746 | **0.9748** |
+| **Naive Bayes (word+char + χ²)** | 0.9773 | 0.9746 | 0.9726 | **0.9735** |
+| **Regresión Logística** | 0.9711 | 0.9732 | 0.9607 | **0.9659** |
+
+**Conclusiones clave**
+- **SVM** obtiene el **mejor F1-macro**, con errores residuales mínimos.
+- **Naive Bayes word+char** queda **muy cerca** y aporta ventajas prácticas:
+  - **`predict_proba`** para calibrar umbrales/confianza y priorizar revisión humana.
+  - Mayor simplicidad y trazabilidad de términos relevantes (útil para explicar decisiones).
+- **Regresión Logística** rinde bien pero pierde **recall en ODS1**, lo que la deja detrás.
+
+---
+
+### 4.4. Modelo seleccionado y criterio
+Seleccionamos **Naive Bayes (word+char + χ²)** como **modelo final** para la etapa actual porque:
+1) Su desempeño es **prácticamente equivalente a SVM** (ΔF1-macro ≈ 0.0013).  
+2) Proporciona **probabilidades**, facilitando políticas de umbral, priorización y análisis de confianza.  
+3) Mantiene **simplicidad** y facilita el análisis de términos/explicaciones para equipos no técnicos.
+
+> Nota: si el único objetivo fuese maximizar F1-macro sin necesidad de probabilidades, **SVM** sería una alternativa válida.
+
+---
+
+### 4.5. Entregables de la sección
+- **Excel de comparación de modelos:**
+[comparacion_modelos_LR_SVM_NB.xlsx](https://github.com/user-attachments/files/22313608/comparacion_modelos_LR_SVM_NB.xlsx)
+
+
+---
+
 ## Sección 5. Trabajo en equipo
 
 ### Roles y tareas de los integrantes
