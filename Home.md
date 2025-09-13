@@ -3,7 +3,7 @@
 ### Roles y tareas de los integrantes
 
 **Raul Insuasty**  
-- **Rol:** Líder de datos y líder de analítica.  
+- **Rol:** Líder del proyecto.  
 - **Tareas:** Entendimiento y preparación de los datos, construcción y evaluación de modelos de clasificación.  
 - **Algoritmo trabajado:** Implementación de modelos de clasificación supervisada (Naive Bayes, SVM y Random Forest), con especial foco en la comparación de métricas.  
 - **Horas dedicadas:** ~20 horas.  
@@ -14,7 +14,7 @@
 ---
 
 **Martin Del Gordo**  
-- **Rol:** Líder de proyecto.  
+- **Rol:** Líder de datos y líder de analítica.  
 - **Tareas:** Evaluación comparativa de algoritmos, ajuste de hiperparámetros y consolidación de resultados. Responsable de la elaboración del video de presentación.  
 - **Algoritmo trabajado:** Optimización de hiperparámetros de modelos mediante GridSearchCV y análisis de resultados.  
 - **Horas dedicadas:** ~18 horas.  
@@ -50,4 +50,4 @@ La distribución se basó en el compromiso en el logro de resultados, la calidad
 - Definir con mayor anticipación un cronograma detallado de tareas para reducir cargas acumuladas al final.  
 - Establecer reuniones de seguimiento más frecuentes para detectar dificultades técnicas a tiempo.  
 - Integrar la elaboración de documentación de manera paralela al modelado, para no dejar esta tarea al final.  
-- Documentar desde el inicio el uso de herramientas de IA generativa para dar mayor 
+- Documentar desde el inicio el uso de herramientas de IA generativa para dar mayor trazabilidad al proceso.
