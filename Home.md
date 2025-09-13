@@ -6,7 +6,7 @@
 - **Rol:** Líder del proyecto.  
 - **Tareas:** Entendimiento y preparación de los datos, construcción y evaluación de modelos de clasificación.  
 - **Algoritmo trabajado:** Implementación de modelos de clasificación supervisada (Naive Bayes, SVM y Regresión Logística), con especial foco en la comparación de métricas.  
-- **Horas dedicadas:** ~20 horas.  
+- **Horas dedicadas:** ~10 horas.  
 - **Retos enfrentados:** Manejo del desbalance de clases y ajustes de parámetros en los modelos.  
 - **Soluciones planteadas:** Uso de técnicas de validación cruzada, métricas balanceadas (f1-score) y experimentación con diferentes representaciones de texto.  
 - **Uso de ChatGPT:** Asistencia en la depuración de código, explicación conceptual de métricas y recomendaciones para la optimización del preprocesamiento.
