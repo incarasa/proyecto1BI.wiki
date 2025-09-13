@@ -95,9 +95,11 @@
   - Escalado de variables numéricas.  
 
 ---
+#### Descarga Canvas an archivo
 
-[**Descargar Canvas en Word**]()
+[**Descargar Canvas en Word**](https://github.com/user-attachments/files/22311758/Canvas.Proyecto.1.docx)
 
+---
 
 ## Sección 5. Trabajo en equipo
 
