@@ -1,3 +1,103 @@
+## Sección 1. Documentación del proceso de aprendizaje automático
+
+### Canvas de Aprendizaje Automático – Proyecto 1 BI
+
+---
+
+#### 1. Tarea de Aprendizaje
+- **Tipo de aprendizaje:** Supervisado  
+- **Qué se predice:** Etiqueta correspondiente a un ODS (1: Fin de la pobreza, 3: Salud y bienestar, 4: Educación de calidad).  
+- **Posibles resultados:** Clasificación en ODS 1, 3 o 4 + probabilidad asociada.  
+- **Momento de observación:** Inmediato, en tiempo real al ingresar la opinión.  
+
+---
+
+#### 2. Decisiones
+- ¿Cómo se convierten los resultados en recomendaciones?  
+  - Agrupación de opiniones por ODS.  
+  - Priorización de problemáticas sociales.  
+  - Informes y dashboards de tendencias.  
+  - Insumos para asignar recursos y monitorear impacto.  
+
+---
+
+#### 3. Propuesta de Valor
+- **Beneficiario final:** UNFPA (Fondo de Población de las Naciones Unidas).  
+- **Problemas abordados:**  
+  - Procesar grandes volúmenes de opiniones ciudadanas.  
+  - Relacionar automáticamente la voz de la ciudadanía con los ODS.  
+  - Reducir tiempo y costos del análisis manual.  
+- **Riesgos:**  
+  - Clasificación incorrecta → decisiones mal orientadas.  
+  - Sesgos en los datos → invisibilización de grupos.  
+  - Dependencia tecnológica sin validación humana.  
+
+---
+
+#### 4. Fuentes de Datos
+- **Fuentes utilizadas:**  
+  - Archivos Excel/CSV con opiniones etiquetadas.  
+  - Datos de prueba adicionales para validación.  
+- **Origen:**  
+  - Suministrados por el curso / procesos de participación ciudadana vinculados a la Agenda 2030.  
+- **Adecuación:**  
+  - Datos directamente relacionados con ODS, en formato texto + etiqueta → adecuados para clasificación supervisada.  
+
+---
+
+#### 5. Simulación de Impacto
+- **Costo/beneficio:**  
+  - Decisiones correctas → mejor asignación de recursos, alto impacto social.  
+  - Decisiones incorrectas → desperdicio de recursos, pérdida de confianza.  
+- **Criterios de éxito:**  
+  - F1-score ≥ 0.70 en las tres clases.  
+  - Coherencia cualitativa de predicciones.  
+  - Estabilidad y utilidad percibida en despliegue.  
+- **Restricciones de equidad:**  
+  - Evitar sesgos hacia comunidades sobrerrepresentadas.  
+  - Asegurar diversidad y justicia en las clasificaciones.  
+
+---
+
+#### 6. Aprendizaje (Uso del Modelo)
+- **Modo de uso:**  
+  - Tiempo real: predicción inmediata por opinión.  
+  - Por lotes: cargas periódicas (diarias/semanales).  
+- **Frecuencia:**  
+  - Continua con cada opinión ingresada.  
+  - Consolidación periódica para reportes.  
+
+---
+
+#### 7. Construcción de Modelos
+- **Número de modelos:**  
+  - 1 modelo final de clasificación.  
+  - ≥3 modelos candidatos en la fase experimental.  
+- **Actualización:**  
+  - Periódicamente con nuevos datos y aumentación (Etapa 2).  
+- **Tiempo disponible:**  
+  - ~2–3 semanas para Etapa 1 (incluye EDA, ingeniería de características, entrenamiento y evaluación).  
+
+---
+
+#### 8. Ingeniería de Características
+- **Variables utilizadas:**  
+  - Texto de la opinión.  
+  - Longitud del texto.  
+  - N-gramas, TF-IDF, embeddings semánticos.  
+  - Metadatos (fecha, ubicación, canal, si existen).  
+- **Transformaciones aplicadas:**  
+  - Limpieza y normalización de texto.  
+  - Tokenización.  
+  - Eliminación de stopwords.  
+  - Lematización/stemming.  
+  - Vectorización (TF-IDF, embeddings).  
+  - Escalado de variables numéricas.  
+
+---
+
+
+
 ## Sección 5. Trabajo en equipo
 
 ### Roles y tareas de los integrantes
