@@ -173,8 +173,8 @@ Seleccionamos **Naive Bayes (word+char + χ²)** como **modelo final** para la e
 ---
 
 ### 4.5. Entregables de la sección
-- **Excel de comparación de modelos:**
-[comparacion_modelos_LR_SVM_NB.xlsx](https://github.com/user-attachments/files/22313608/comparacion_modelos_LR_SVM_NB.xlsx)
+- **Video sustentación:**
+[Video](https://youtu.be/nBCUeMPn6Do)
 
 
 ---
