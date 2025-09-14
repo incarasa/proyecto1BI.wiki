@@ -173,7 +173,7 @@ Seleccionamos **Naive Bayes (word+char + χ²)** como **modelo final** para la e
 ---
 
 ### 4.5. Entregables de la sección
-- **Video sustentación:**
+- Video sustentación:
  [Link a YouTube](https://youtu.be/nBCUeMPn6Do)
 
 
